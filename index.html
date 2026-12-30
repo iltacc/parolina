@@ -153,7 +153,7 @@
 const $ = id => document.getElementById(id);
 
 const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z\s]/g, " ");
-const toList = s => [...new Set(norm(s).split(/\s+/).filter(w => w.length >= 3 && w.length <= 10))];
+const toList = s => [...new Set(norm(s).split(/\s+/).filter(w => w.length >= 3 && w.length <= 12))];
 const POOL = toList(VOCABOLARIO);
 
 // Numero casuale sicuro e senza bias in [0, n)

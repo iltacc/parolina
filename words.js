@@ -291,6 +291,26 @@ yorkshire jack russell schnauzer pinscher pechinese lhasa bichon papillon spitz
 basenji saluki afgano borzoi dingo kelpie corgi bovaro pitbull amstaf
 weimaraner vizsla lagotto cirneco pug poodle schipperke briard beauceron leonberger`;
 
+// Nomi di persona desueti, d'altri tempi
+const NOMI_DESUETI = `
+ermenegilda ermenegildo gertrude geltrude eufemia eusebio eustachio filomena fortunata fortunato
+genoveffa gelsomina gustavo igino ildebrando ines iolanda ippolito isidoro italo
+leopoldo libero lucrezia ludovico marcellino nazzareno nicodemo onofrio oreste orsola
+osvaldo ottavio pancrazio pasquale petronilla pierina primo prospero quintino raimondo
+remo romilda rosalba rodolfo romualdo rutilio sabatino saturnino serafina serafino
+settimio silvestro taddeo teodolinda teodoro tranquillo ubaldo ulderico umberto urbano
+vincenza virgilio vitaliano zaccaria zeffirino zelinda adalgisa adelaide adelmo agapito
+agostino alarico albina alcide amalia ambrogio anselmo armando arturo assunta
+attilio augusto aurelio barnaba bartolomeo battista benedetta benvenuto bernardo bertoldo
+callisto calogero cesira cirillo clotilde concetta corrado cosimo crescenzo crocifissa
+dalmazio delfina demetrio dionigi domitilla edvige egidio elpidio emerenziana ercole
+ermelinda ernesta evaristo ezechiele fausto felicita ferdinando fiorenzo firmino flaminio
+fosca gaudenzio gedeone giacinta gioacchino girolamo giuditta gualtiero guglielmo ignazio
+ilario isolina lamberto liberata lucrezio manfredi mafalda marcello melchiorre modesto
+nabucco nemesio norberto odone olindo ortensia osvalda pacifico palmira pellegrino
+placido policarpo rachele raffaella sigismondo speranza tarcisio tecla teresina tullio
+valeriano venanzio veronica vittorino walter zita`;
+
 // Vocabolario completo: tutte le liste insieme
-const VOCABOLARIO = [GENERALI, PESCI, CANI, NOMI, CITTA, NAZIONI, STORIA, CANZONI, CANTANTI, VEGETALI,
+const VOCABOLARIO = [GENERALI, PESCI, CANI, NOMI_DESUETI, NOMI, CITTA, NAZIONI, STORIA, CANZONI, CANTANTI, VEGETALI,
   ...Object.values(TEMI).map(t => t.parole)].join(" ");
